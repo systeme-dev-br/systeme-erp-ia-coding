@@ -1,4 +1,5 @@
 - [Issues e milestones do backlog criados no GitHub](issues-milestones-backlog.md) — 151 issues (#197–347) + 13 milestones (F0–F12) criados em 2026-12-10, todos abertos; fechar os já entregues fica para depois (heurística automática não é confiável).
+- [f3-06: reauditoria AUD-006 e guard via WSL](f3-06-reauditoria-aud-006-guard-wsl.md) — guard real via WSL achou 2 bugs de schema que a auditoria manual deixou passar; PR #347 mesclada; f3-06 pronto para o passo 06.
 - [Ritmo em lotes pequenos](ritmo-lotes-pequenos.md) — um módulo/issue por vez, com confirmação entre cada um; nunca mesclar PR sozinho.
 - [Escopo reduzido honesto](escopo-reduzido-honesto.md) — quando o problema é maior que a issue, cortar e documentar em vez de cobrir mal.
 - [Dois projetos ativos](dois-projetos-ativos.md) — o cwd é systeme-erp, mas o trabalho recente foi no koinonia-kids.
